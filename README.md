@@ -12,7 +12,7 @@ The prediction task is to predict the Churn variable, a binary yes/no. There are
 
 | Model | Key Assumptions Checked | Evidence | Concern |
 |---|---|---|---|
-| Linear regression |  |  |  |
+| Linear regression | Linearity, Residuals vs. Fitted Values, RESET test, Independence of observations, Homoscedasticity, Normality of Residuals, Q-Q Plot, Jarque-Bera, Multicollinearity, Influential Outliers | Evidence consisted as plots or score values. For example, the histogram of residuals does not match a normal shape. The extremely small RESET test shows that linear regression is not a great fit. | Almost every assumption is violated. Primarily, the output variable is binary and not continuous, so linearity itself is violated. This causes many tests to fail such as the RESET test which is significantly smaller than 0.05.  |
 | Logistic regression |  |  |  |
 | GAM | Multicollinearity, Response Distribution | There is evidence of a binary response, and of mostly non multicollinear features. Most VIF values are below 10, indicating not much concern. | There are some VIF values above 10, primarily some of the categorical variables are adding the encodings. This isn't much of a concern, but should be taken into account. Also, tenure, MonthlyCharges, and TotalCharges are fairly correlated with each other, so this should be accounted for as well. |
 
