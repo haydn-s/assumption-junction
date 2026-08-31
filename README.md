@@ -20,7 +20,7 @@ The prediction task is to predict the Churn variable, a binary yes/no. There are
 
 | Model | Performance Evidence | Interpretability Strength | Interpretability Weakness |
 |---|---|---|---|
-| Linear regression |  |  |  |
+| Linear regression | Test MSE was 0.1459 and Test R^2 was 0.255. Plot of actual vs predicted churn values. | An interpretability strength of linear regression is that coefficients are easy to explain. Each one compared to the target variable explains a clear directional and magnitude of their relationship. | An interpretability weakness of linear regression is that correlated coefficients make them harder to explain. This is the case in this context. |
 | Logistic regression |  |  |  |
 | GAM | F1-Score = .5567 | The coefficients of the model features are interpretable as they are straight numbers that relate to the various feature functions. Also, the partial dependence graphs allow for people to see how the target relates to specific features. | The curves are additive on the log-odds scale, which is less interpretable when viewing on this scale compared to probabilities. |
 
