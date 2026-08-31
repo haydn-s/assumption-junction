@@ -1,6 +1,6 @@
-# Team Name: Team Hadyn
+# Team Name: Team "The Ohio State University Fans" (especially Rahul)
 
-### Contributors: Hadyn Stucker, Rahul Govil, Konur Nordberg
+### Contributors: Haydn Stucker, Rahul Govil, Konur Nordberg
 
 ## Dataset
 
