@@ -28,10 +28,10 @@ The prediction task is to predict the Churn variable, a binary yes/no. There are
 
 Recommended model: **Logistic Regression**
 
-Why this model:
+Why this model: **It's a binary classification model, logistic regression has the most interpretability. The performance results also show that a logistic model has the best F1-Score.**
 
-What the company can responsibly conclude:
+What the company can responsibly conclude: **InternetService and ContractType are the best indicators for churn.**
 
-What the company should not conclude yet:
+What the company should not conclude yet: **With the class imbalance, we could still be predicting false-positives. The results should be analyzed deeper before pushing to production.**
 
-One next analysis we would run:
+One next analysis we would run: **Investigate the data more to clean up impacts from class imbalance. We would also investigate regularization and explore the impacts L1 and L2.**
